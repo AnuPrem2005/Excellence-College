@@ -254,7 +254,7 @@ const Home = () => {
         <div className="flex justify-center">
         <button onClick={() => navigate("/Admissions")} className="mt-10 bg-yellow-800 text-white px-7 py-3 rounded-4xl hover:bg-yellow-900 cursor-pointer">Apply For Admission</button>
         </div>
-        <div className="flex justify-center gap-13 mt-20">
+        <div className="flex justify-center gap-5 md:gap-13 lg:gap-13 mt-20">
           <div>
             <div className="p-7 rounded-xl bg-gray-100">
             <IoDocumentTextOutline className=" text-5xl text-teal-700" />
