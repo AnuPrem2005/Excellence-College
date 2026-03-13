@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Clg1 from "../assets/Clg.avif";
-import Clg2 from "../assets/Clg 2.avif";
+import Clg2 from "/clg 2.avif";
 import Clg3 from "../assets/clg 3.jpg";
 import { FaArrowRight } from "react-icons/fa";
 import Bg from '../assets/bg.jpg';
